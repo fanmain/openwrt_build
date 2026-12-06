@@ -73,7 +73,7 @@ config = "Config/SUPERGATEWAY-S20P-MT76.txt"
 
 # 京东云无线宝赵云
 [profiles.jdcloud-re-cs-06]
-display_name = "京东云无线宝赵云 · JDCloud RE-CS-06"
+display_name = "JDCloud RE-CS-06"
 hostname = "JDCLOUD-RE-CS-06"
 source = "viking"
 config = "Config/JDCLOUD-RE-CS-06.txt"
