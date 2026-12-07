@@ -609,7 +609,7 @@ def remove_packages(tree, names):
 def integrate(lock, tree):
     env = {**os.environ, "GITHUB_WORKSPACE": str(ROOT), "WRT_PROFILE": lock["profile_id"]}
     special_packages = {
-        "honk": ("Honk.sh", "HONK_COMMIT"),
+        # "honk": ("Honk.sh", "HONK_COMMIT"),
     }
     for name, package in lock["packages"].items():
         mode = package["mode"]
@@ -1045,7 +1045,7 @@ def apply_defaults(tree, values, vendor=False, wireless_defaults=None):
         # these switches, so a kept-config sysupgrade must not disable services.
         for relative, options in (
             ("package/daed/files/daed.config", ("enabled",)),
-            ("package/honk/files/honk.config", ("enabled",)),
+            # ("package/honk/files/honk.config", ("enabled",)),
         ):
             path = tree / relative
             content = path.read_text()
